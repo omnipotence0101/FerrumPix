@@ -350,6 +350,10 @@ All packages are in the [latest release](https://github.com/Bitpainter75/FerrumP
 
 On Arch and its derivatives there is [ferrumpix-bin](https://aur.archlinux.org/packages/ferrumpix-bin) in the AUR.
 
+To open a photo from a terminal, run `ferrumpix "/path/to/My photo.jpg"`. A folder path opens that folder. To start FerrumPix on its own, run `ferrumpix`.
+
+In a `.desktop` file, the launcher replaces `%F` in `Exec=ferrumpix %F` with the selected file paths. When launching FerrumPix directly from another program, leave out `%F` and pass the path as a single argument. On startup FerrumPix uses the first path only.
+
 The AppImage carries update information, so tools that manage AppImages find new versions on their own.
 
 ### Windows
